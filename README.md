@@ -1,18 +1,13 @@
 <div align="center">
 
-  <!-- HEADER DYNAMIC WAVE BANNER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=9,15,24&height=200&section=header&text=CoriosMwRaw&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%7C%20Mobile%20%26%20Industrial%20Systems%20Architect&descFontSize=18&descAlignY=58&descAlign=50" width="100%" alt="Header Banner" />
-
-  <br>
-
-  <!-- ANIMATED TYPING SVG -->
+  <!-- NATIVE REPO BANNER (100% NATIVE COMPATIBILITY WITH GITHUB MOBILE & DESKTOP) -->
   <a href="https://github.com/CoriosMwRaw">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Hola+Mundo!+%F0%9F%91%8B+Bienvenido+a+mi+espacio;Software+Engineer+%26+Mobile+Architect+%F0%9F%9A%80;Flutter+%E2%80%A2+Dart+%E2%80%A2+Android+%E2%80%A2+Offline-First+%F0%9F%93%B1;Java+%E2%80%A2+MySQL+%E2%80%A2+CBM+%E2%80%A2+Industrial+IoT+%E2%9A%99%EF%B8%8F;Creador+del+Ecosistema+Corios+CMMS" alt="Typing SVG" />
+    <img src="assets/header-banner.svg" width="100%" alt="Corios Systems Architecture Banner" />
   </a>
 
   <br><br>
 
-  <!-- PROFILE VIEWS COUNTER & BADGES -->
+  <!-- PROFILE VIEWS COUNTER & STATUS BADGES -->
   <img src="https://komarev.com/ghpvc/?username=CoriosMwRaw&style=flat-square&color=0284c7&label=PROFILE+VIEWS" alt="Profile Views" />
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Status-Building%20the%20Future-0ea5e9?style=flat-square&logo=github" alt="Status" />
@@ -131,11 +126,4 @@ corios@workstation:~$ whoami --verbose
 
 <div align="center">
   <sub>Construido con dedicación, arquitectura limpia y código de misión crítica 🚀 · <b>@CoriosMwRaw</b></sub>
-</div>
-
-<br>
-
-<!-- FOOTER WAVE -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,15,9&height=120&section=footer" width="100%" alt="Footer" />
 </div>
