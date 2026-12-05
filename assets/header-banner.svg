@@ -166,7 +166,7 @@
       <g transform="translate(22, 56)">
         <rect class="emblem-frame" x="0" y="0" width="72" height="72" rx="14" fill="#0A0A0A" stroke="#E11D48" stroke-width="1.2"/>
         <!-- Official Koryx-Systems Geometric Emblem (Cat, Squirrel, Panda "K") -->
-        <g transform="translate(10 11) scale(0.108) translate(-278 -165)">
+        <g transform="translate(8 11) scale(0.108) translate(-278 -165)">
           <g fill="#FAFAFA" fill-rule="evenodd">
             <path d="M 408.00 303.00 L 408.00 305.50 L 420.50 317.00 L 422.00 316.75 Q 423.50 316.50 434.50 305.00 L 434.50 305.00 L 433.00 302.00 L 431.00 301.50 Q 429.00 301.00 420.00 301.00 Q 411.00 301.00 408.00 303.00 Z"/>
             <path d="M 475.50 258.00 L 459.25 262.00 Q 443.00 266.00 439.00 270.00 Q 435.00 274.00 434.00 285.00 L 434.00 285.00 L 443.00 277.00 L 447.50 286.00 L 454.50 286.50 L 456.75 283.50 Q 459.00 280.50 458.50 271.50 L 458.50 271.50 L 464.25 269.00 Q 470.00 266.50 472.25 264.00 Q 474.50 261.50 475.50 258.00 Z"/>
@@ -247,52 +247,65 @@
       <rect x="536" y="8" width="128" height="22" rx="11" fill="#E11D48" fill-opacity="0.14" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1"/>
       <text x="600" y="22.5" text-anchor="middle" fill="#FB7185" class="mono" font-size="10.8" font-weight="700">@CoriosMwRaw</text>
 
-      <!-- YAML Code Area -->
+      <!-- YAML Code Area (fixed value column x=160 for crisp alignment) -->
       <g transform="translate(0, 48)" class="mono" font-size="11.8">
         <text x="32" y="18" text-anchor="end" fill="#52525B"> 1</text>
-        <text x="48" y="18"><tspan fill="#E11D48" font-weight="700">engineer:</tspan></text>
+        <text x="48" y="18" fill="#E11D48" font-weight="700">engineer:</text>
 
         <text x="32" y="40" text-anchor="end" fill="#52525B"> 2</text>
-        <text x="64" y="40"><tspan fill="#71717A">handle:      </tspan><tspan fill="#FAFAFA" font-weight="600">"CoriosMwRaw"</tspan></text>
+        <text x="64" y="40" fill="#71717A">handle:</text>
+        <text x="160" y="40" fill="#FAFAFA" font-weight="600">"CoriosMwRaw"</text>
 
         <text x="32" y="62" text-anchor="end" fill="#52525B"> 3</text>
-        <text x="64" y="62"><tspan fill="#71717A">role:        </tspan><tspan fill="#FAFAFA">"Software Engineer &amp; Systems Architect"</tspan></text>
+        <text x="64" y="62" fill="#71717A">role:</text>
+        <text x="160" y="62" fill="#FAFAFA">"Software Engineer &amp; Systems Architect"</text>
 
         <text x="32" y="84" text-anchor="end" fill="#52525B"> 4</text>
-        <text x="64" y="84"><tspan fill="#71717A">venture:     </tspan><tspan fill="#FB7185" font-weight="700">"Koryx-Systems"</tspan><tspan fill="#71717A"> # Launching Tech Startup</tspan></text>
+        <text x="64" y="84" fill="#71717A">venture:</text>
+        <text x="160" y="84"><tspan fill="#FB7185" font-weight="700">"Koryx-Systems"</tspan><tspan fill="#71717A"> # Launching Tech Startup</tspan></text>
 
         <text x="32" y="106" text-anchor="end" fill="#52525B"> 5</text>
-        <text x="64" y="106"><tspan fill="#71717A">apps_ui:     </tspan><tspan fill="#22D3EE">["Flutter Desktop/Mobile", "Electron", "PyWebView"]</tspan></text>
+        <text x="64" y="106" fill="#71717A">apps_ui:</text>
+        <text x="160" y="106" fill="#22D3EE">["Flutter Desktop/Mobile", "Electron", "PyWebView"]</text>
 
         <text x="32" y="128" text-anchor="end" fill="#52525B"> 6</text>
-        <text x="64" y="128"><tspan fill="#71717A">backend:     </tspan><tspan fill="#FAFAFA">["Python", "FastAPI", "PostgreSQL", "SQLite WAL"]</tspan></text>
+        <text x="64" y="128" fill="#71717A">backend:</text>
+        <text x="160" y="128" fill="#FAFAFA">["Python", "FastAPI", "PostgreSQL", "SQLite WAL"]</text>
 
         <text x="32" y="150" text-anchor="end" fill="#52525B"> 7</text>
-        <text x="64" y="150"><tspan fill="#71717A">web_3d:      </tspan><tspan fill="#FB7185">["React 19", "Next.js 16", "Tailwind v4", "Three.js"]</tspan></text>
+        <text x="64" y="150" fill="#71717A">web_3d:</text>
+        <text x="160" y="150" fill="#FB7185">["React 19", "Next.js 16", "Tailwind v4", "Three.js"]</text>
 
         <text x="32" y="172" text-anchor="end" fill="#52525B"> 8</text>
-        <text x="64" y="172"><tspan fill="#71717A">ai_iot:      </tspan><tspan fill="#34D399">["Ollama", "faster-whisper", "Piper TTS", "ESP32"]</tspan></text>
+        <text x="64" y="172" fill="#71717A">ai_iot:</text>
+        <text x="160" y="172" fill="#34D399">["Ollama", "faster-whisper", "Piper TTS", "ESP32"]</text>
 
         <text x="32" y="194" text-anchor="end" fill="#52525B"> 9</text>
-        <text x="64" y="194"><tspan fill="#71717A">shipped:     </tspan><tspan fill="#FAFAFA">["Corios CMMS v2", "Edén Rosa", "OpenCV Studio"]</tspan></text>
+        <text x="64" y="194" fill="#71717A">shipped:</text>
+        <text x="160" y="194" fill="#FAFAFA">["Corios CMMS v2", "Edén Rosa", "OpenCV Studio"]</text>
 
         <text x="32" y="216" text-anchor="end" fill="#52525B">10</text>
-        <text x="64" y="216"><tspan fill="#71717A">active_rd:   </tspan><tspan fill="#22D3EE">["Kory Offline AI Tutor", "AgroSpectra GIS/IoT"]</tspan></text>
+        <text x="64" y="216" fill="#71717A">active_rd:</text>
+        <text x="160" y="216" fill="#22D3EE">["Kory Offline AI Tutor", "AgroSpectra GIS/IoT"]</text>
 
         <text x="32" y="238" text-anchor="end" fill="#52525B">11</text>
-        <text x="64" y="238"><tspan fill="#71717A">standards:   </tspan><tspan fill="#A1A1AA">["Offline-First Sync", "ISO 14224", "LOTO", "RBAC"]</tspan></text>
+        <text x="64" y="238" fill="#71717A">standards:</text>
+        <text x="160" y="238" fill="#A1A1AA">["Offline-First Sync", "ISO 14224", "LOTO", "RBAC"]</text>
 
         <text x="32" y="260" text-anchor="end" fill="#52525B">12</text>
-        <text x="64" y="260"><tspan fill="#71717A">location:    </tspan><tspan fill="#FAFAFA">"Mexico (UTC-6) · Remote Worldwide"</tspan></text>
+        <text x="64" y="260" fill="#71717A">location:</text>
+        <text x="160" y="260" fill="#FAFAFA">"Mexico (UTC-6) · Remote Worldwide"</text>
 
         <text x="32" y="282" text-anchor="end" fill="#52525B">13</text>
-        <text x="64" y="282"><tspan fill="#71717A">languages:   </tspan><tspan fill="#FAFAFA">["Spanish", "English"]</tspan></text>
+        <text x="64" y="282" fill="#71717A">languages:</text>
+        <text x="160" y="282" fill="#FAFAFA">["Spanish", "English"]</text>
 
         <!-- Active Highlighted Line 14 -->
         <rect x="40" y="291" width="632" height="23" rx="3" fill="#E11D48" fill-opacity="0.08"/>
         <text x="32" y="306" text-anchor="end" fill="#E11D48" font-weight="700">14</text>
-        <text x="64" y="306"><tspan fill="#71717A">status:      </tspan><tspan fill="#34D399" font-weight="700">"● Open to Senior Roles &amp; Custom Projects"</tspan></text>
-        <rect class="cursor-block" x="486" y="295" width="7.5" height="14.5" rx="1" fill="#22D3EE"/>
+        <text x="64" y="306" fill="#71717A">status:</text>
+        <text x="160" y="306" fill="#34D399" font-weight="700">"● Open to Senior Roles &amp; Custom Projects"</text>
+        <rect class="cursor-block" x="467" y="295" width="7.5" height="14.5" rx="1" fill="#22D3EE"/>
       </g>
 
       <!-- Neovim Statusline -->
