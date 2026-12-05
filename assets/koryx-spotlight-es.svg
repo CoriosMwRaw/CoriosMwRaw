@@ -119,7 +119,7 @@
       <rect width="240" height="164" rx="10" fill="#141417" stroke="#262626" stroke-width="1"/>
       <rect class="kx-bar-1" x="14" y="0" width="90" height="2.5" rx="1.25" fill="#E11D48"/>
       <text x="16" y="28" fill="#FB7185" class="mono" font-size="10" font-weight="700">01 · SISTEMAS CORE</text>
-      <text x="16" y="52" fill="#FAFAFA" class="sans" font-size="14.2" font-weight="700">Software a Medida &amp; SaaS</text>
+      <text x="16" y="52" fill="#FAFAFA" class="sans" font-size="14.2" font-weight="700">Software a la Medida y SaaS</text>
       <text x="16" y="76" fill="#A1A1AA" class="sans" font-size="11.5">ERP, POS y CMMS diseñados</text>
       <text x="16" y="93" fill="#A1A1AA" class="sans" font-size="11.5">para operar a escala real</text>
       <text x="16" y="110" fill="#A1A1AA" class="sans" font-size="11.5">con telemetría en la nube.</text>

@@ -2,18 +2,18 @@
 
   <!-- SELECTOR DE IDIOMA -->
   <p>
-    <a href="README.md">
+    <a href="https://github.com/CoriosMwRaw/CoriosMwRaw/blob/main/README.md">
       <img src="https://img.shields.io/badge/LANG-ENGLISH-27272A?style=for-the-badge&labelColor=0A0A0A" alt="Switch to English" />
     </a>
     &nbsp;
-    <a href="README.es.md">
+    <a href="https://github.com/CoriosMwRaw/CoriosMwRaw/blob/main/README.es.md">
       <img src="https://img.shields.io/badge/IDIOMA-ESPA%C3%91OL-E11D48?style=for-the-badge&labelColor=0A0A0A" alt="Español (Activo)" />
     </a>
   </p>
 
   <!-- HERO BANNER ANIMADO (SVG NATIVO — OBSIDIANA & CARMESÍ + EMBLEMA KORYX-SYSTEMS) -->
   <a href="https://github.com/CoriosMwRaw">
-    <img src="assets/header-banner.svg" width="100%" alt="CoriosMwRaw — Ingeniero de Software, Arquitecto de Sistemas y Fundador en Koryx-Systems" />
+    <img src="assets/header-banner-es.svg" width="100%" alt="CoriosMwRaw — Ingeniero de Software, Arquitecto de Sistemas y Fundador en Koryx-Systems" />
   </a>
 
   <br><br>
@@ -27,7 +27,7 @@
     <img src="https://img.shields.io/badge/Correo-themastercorios%40gmail.com-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo Electrónico" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Estado-Disponible%20Empleo%20%26%20Proyectos-10B981?style=for-the-badge&labelColor=0A0A0A" alt="Disponible para Empleo y Proyectos a la Medida" />
+  <img src="https://img.shields.io/badge/Estado-Disponible%20para%20Empleo%20y%20Proyectos-10B981?style=for-the-badge&labelColor=0A0A0A" alt="Disponible para Empleo y Proyectos a la Medida" />
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=CoriosMwRaw&style=for-the-badge&color=E11D48&label=VISITAS+PERFIL" alt="Visitas al Perfil" />
 
@@ -56,7 +56,7 @@
 
 <br>
 
-> **Koryx-Systems** es la startup de ingeniería y stack tecnológico que estamos iniciando para diseñar, desarrollar y desplegar software a la medida, plataformas SaaS, aplicaciones multiplataforma y experiencias web 3D para empresas que buscan confiabilidad real en producción y diseño pulido sin plantillas genéricas.
+> **Koryx-Systems** es la startup de ingeniería y stack tecnológico que estoy iniciando para diseñar, desarrollar y desplegar software a la medida, plataformas SaaS, aplicaciones multiplataforma y experiencias web 3D para empresas que buscan confiabilidad real en producción y diseño pulido sin plantillas genéricas.
 
 <br>
 
@@ -66,10 +66,10 @@
 
 | Sistema | Dominio y Stack | Arquitectura e Impacto Real | Acceso |
 | :--- | :--- | :--- | :---: |
-| **Corios CMMS Desktop v2** | **CMMS Industrial / Escritorio**<br>`Flutter Desktop` · `Dart` · `SQLite FFI` · `PostgreSQL (Aiven)` | Plataforma de mantenimiento industrial 100% offline-first con sincronización delta bidireccional, taxonomía ISO 14224, bloqueos de seguridad LOTO, kiosko QR/BOM, analítica MTBF/MTTR, RBAC y bitácora criptográfica SHA-256. | [![Releases](https://img.shields.io/badge/Releases-P%C3%BAblicos-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/cmms-desktop-releases) |
-| **Edén Rosa Software** | **POS Retail, ERP y E-Commerce**<br>`Python` · `FastAPI` · `Next.js 16` · `PyWebView` · `SQLite` · `PostgreSQL` · `Tailwind CSS` | Suite comercial entregada en producción: punto de venta táctil de escritorio en menos de 3 segundos, taller floral con Kanban/BOM, inventario multialmacén, cortes de caja auditables y tienda web PWA en Next.js con Mercado Pago. | [![Releases](https://img.shields.io/badge/Releases-P%C3%BAblicos-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/eden-rosa-releases) |
+| **Corios CMMS Desktop v2** | **CMMS Industrial / Escritorio**<br>`Flutter Desktop` · `Dart` · `SQLite FFI` · `PostgreSQL (Aiven)` | Plataforma de mantenimiento industrial 100% offline-first con sincronización delta bidireccional, taxonomía ISO 14224, bloqueos de seguridad LOTO, kiosko QR/BOM, analítica MTBF/MTTR, RBAC y bitácora criptográfica SHA-256. | [![Releases](https://img.shields.io/badge/Descargas-P%C3%BAblicas-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/cmms-desktop-releases) |
+| **Edén Rosa Software** | **Punto de Venta, ERP y E-Commerce**<br>`Python` · `FastAPI` · `Next.js 16` · `PyWebView` · `SQLite` · `PostgreSQL` · `Tailwind CSS` | Suite comercial entregada en producción: punto de venta táctil de escritorio con cobro en menos de 3 segundos, taller floral con Kanban/BOM, inventario multialmacén, cortes de caja auditables y tienda web PWA en Next.js con Mercado Pago. | [![Releases](https://img.shields.io/badge/Descargas-P%C3%BAblicas-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/eden-rosa-releases) |
 | **OpenCV Studio** | **Software de Escritorio Open Source**<br>`Electron` · `Vanilla JS` · `HTML5 / CSS3` · `Parser OpenXML / PDF` | Creador de currículums libre, 100% offline y optimizado para filtros ATS (MIT). Incluye extractor heurístico de PDF/DOCX, auditoría ATS animada de 48 parámetros, 6 plantillas ejecutivas, interfaz bilingüe e instalador firmado para Windows. | [![Open Source](https://img.shields.io/badge/C%C3%B3digo-Open%20Source-22D3EE?style=flat-square&logo=github&logoColor=0A0A0A)](https://github.com/CoriosMwRaw/opencv-studio) |
-| **Kory** | **Asistente de Voz con IA Offline**<br>`Flutter Desktop` · `Python` · `FastAPI` · `Ollama / llama.cpp` · `faster-whisper` · `Piper TTS` · `SQLite` | Tutor de inglés técnico 100% privado integrado al flujo de trabajo de programadores. Overlay sin bordes always-on-top con pipeline de voz continuo manos libres (VAD + wake-word + LLM local + TTS neuronal + evaluación de pronunciación). | ![Privado en Desarrollo](https://img.shields.io/badge/Privado-En%20Desarrollo-27272A?style=flat-square) |
+| **Kory** | **Asistente de Voz con IA Offline**<br>`Flutter Desktop` · `Python` · `FastAPI` · `Ollama / llama.cpp` · `faster-whisper` · `Piper TTS` · `SQLite` | Tutor de inglés técnico 100% privado integrado al flujo de trabajo de programadores. Ventana flotante sin bordes y siempre visible con pipeline de voz continuo manos libres (VAD + wake-word + LLM local + TTS neuronal + evaluación de pronunciación). | ![Privado en Desarrollo](https://img.shields.io/badge/Privado-En%20Desarrollo-27272A?style=flat-square) |
 | **AgroSpectra** | **AgriTech Satelital e IoT Edge**<br>`Python` · `Sentinel-2` · `Google Earth Engine` · `Streamlit` · `ESP32` · `GeoJSON` | Monitoreo multiespectral satelital y zonificación inteligente de cosechas parciales combinado con nodos sensores ESP32 de suelo y microclima diseñados para zonas agrícolas con conectividad limitada. | ![Privado I+D](https://img.shields.io/badge/Privado-I%2BD%20Activo-27272A?style=flat-square) |
 
 <br>
@@ -124,7 +124,7 @@
 
 | Para Empresas y Equipos de Ingeniería | Para Clientes y Proyectos a la Medida |
 | :--- | :--- |
-| Listo para integrarme como **Ingeniero Full-Stack / Sistemas / Flutter / Python** capaz de llevar arquitectura, bases de datos, APIs, apps de escritorio o móvil y diseño frontend de alto nivel desde el primer día. | ¿Necesitas una **aplicación a medida, plataforma SaaS, ERP/POS o sitio web interactivo 3D**? A través de **Koryx-Systems**, llevamos tu producto desde la arquitectura y el diseño visual hasta producción. |
+| Listo para integrarme como **Ingeniero Full-Stack / Sistemas / Flutter / Python** capaz de llevar arquitectura, bases de datos, APIs, apps de escritorio o móvil y diseño frontend de alto nivel desde el primer día. | ¿Necesitas una **aplicación a medida, plataforma SaaS, ERP/POS o sitio web interactivo 3D**? A través de **Koryx-Systems**, llevo tu producto desde la arquitectura y el diseño visual hasta producción. |
 
 <br>
 
@@ -138,6 +138,6 @@
 
   <br><br>
 
-  <img src="assets/footer-wave.svg" width="100%" alt="CoriosMwRaw · Koryx-Systems — Confiabilidad, Velocidad y Diseño de Ingeniería" />
+  <img src="assets/footer-wave-es.svg" width="100%" alt="CoriosMwRaw · Koryx-Systems — Confiabilidad, Velocidad y Diseño de Ingeniería" />
 
 </div>

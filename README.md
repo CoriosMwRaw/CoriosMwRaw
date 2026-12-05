@@ -2,11 +2,11 @@
 
   <!-- LANGUAGE SWITCHER -->
   <p>
-    <a href="README.md">
+    <a href="https://github.com/CoriosMwRaw/CoriosMwRaw/blob/main/README.md">
       <img src="https://img.shields.io/badge/LANG-ENGLISH-E11D48?style=for-the-badge&labelColor=0A0A0A" alt="English (Active)" />
     </a>
     &nbsp;
-    <a href="README.es.md">
+    <a href="https://github.com/CoriosMwRaw/CoriosMwRaw/blob/main/README.es.md">
       <img src="https://img.shields.io/badge/IDIOMA-ESPA%C3%91OL-27272A?style=for-the-badge&labelColor=0A0A0A" alt="Ver en Español" />
     </a>
   </p>
@@ -67,7 +67,7 @@
 | System | Domain &amp; Stack | Architecture &amp; Real-World Impact | Access |
 | :--- | :--- | :--- | :---: |
 | **Corios CMMS Desktop v2** | **Industrial CMMS / Desktop**<br>`Flutter Desktop` · `Dart` · `SQLite FFI` · `PostgreSQL (Aiven)` | Pure offline-first plant maintenance platform with bidirectional delta sync, ISO 14224 failure taxonomy, LOTO safety locks, BOM/QR kiosk, MTBF/MTTR analytics, RBAC, and SHA-256 audit logging. | [![Releases](https://img.shields.io/badge/Releases-Public-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/cmms-desktop-releases) |
-| **Edén Rosa Software** | **Retail POS, ERP &amp; E-Commerce**<br>`Python` · `FastAPI` · `Next.js 16` · `PyWebView` · `SQLite` · `PostgreSQL` · `Tailwind CSS` | Full commercial suite delivered to production: sub-3s touch POS desktop terminal, floral workshop BOM Kanban, multi-warehouse inventory &amp; shift cash audits, plus a Next.js PWA boutique store with Mercado Pago checkout. | [![Releases](https://img.shields.io/badge/Releases-Public-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/eden-rosa-releases) |
+| **Edén Rosa Software** | **Retail POS, ERP &amp; E-Commerce**<br>`Python` · `FastAPI` · `Next.js 16` · `PyWebView` · `SQLite` · `PostgreSQL` · `Tailwind CSS` | Full commercial suite delivered to production: touch POS desktop terminal with sub-3-second checkout, floral workshop BOM Kanban, multi-warehouse inventory &amp; shift cash audits, plus a Next.js PWA boutique store with Mercado Pago checkout. | [![Releases](https://img.shields.io/badge/Releases-Public-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/eden-rosa-releases) |
 | **OpenCV Studio** | **Open-Source Desktop Tool**<br>`Electron` · `Vanilla JS` · `HTML5 / CSS3` · `OpenXML / PDF Parser` | 100% free, offline, ATS-optimized CV/Resume builder (MIT). Features a heuristic PDF/DOCX extractor, animated 48-point ATS radar audit, 6 executive templates, bilingual UI, and digitally signed Windows installer. | [![Open Source](https://img.shields.io/badge/Code-Open%20Source-22D3EE?style=flat-square&logo=github&logoColor=0A0A0A)](https://github.com/CoriosMwRaw/opencv-studio) |
 | **Kory** | **Offline AI Voice Assistant**<br>`Flutter Desktop` · `Python` · `FastAPI` · `Ollama / llama.cpp` · `faster-whisper` · `Piper TTS` · `SQLite` | Privacy-first technical English tutor embedded in a developer's workflow. Frameless always-on-top overlay with continuous hands-free voice pipeline (VAD + wake-word + local LLM + neural TTS + pronunciation scoring). | ![Private Build](https://img.shields.io/badge/Private-Active%20Build-27272A?style=flat-square) |
 | **AgroSpectra** | **AgriTech GIS &amp; Edge IoT**<br>`Python` · `Sentinel-2` · `Google Earth Engine` · `Streamlit` · `ESP32` · `GeoJSON` | Multispectral satellite monitoring and automated partial-harvest parcel zoning combined with low-cost ESP32 soil &amp; microclimate telemetry nodes engineered for low-connectivity agricultural fields. | ![Private R&D](https://img.shields.io/badge/Private-Active%20R%26D-27272A?style=flat-square) |
