@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 112" width="1180" height="112" role="img" aria-label="CoriosMwRaw — Cierre Koryx-Systems">
+  <defs>
+    <style><![CDATA[
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes waveA {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-590px); }
+      }
+      @keyframes waveB {
+        0% { transform: translateX(-590px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes beacon {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .wave-a { animation: waveA 11s linear infinite; }
+      .wave-b { animation: waveB 15s linear infinite; }
+      .beacon-dot { animation: beacon 2.4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-a, .wave-b, .beacon-dot { animation: none; }
+      }
+    ]]></style>
+    <linearGradient id="fw-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="50%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="fw-crimson" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="fw-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.02"/>
+    </linearGradient>
+    <clipPath id="fw-clip">
+      <rect x="0.75" y="0.75" width="1178.5" height="110.5" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fw-clip)">
+    <rect width="1180" height="112" fill="url(#fw-bg)"/>
+
+    <!-- Dual Seamless Animated Waves (3 cycles of 590px = 1770px) -->
+    <g class="wave-a">
+      <path d="M 0 74 Q 147.5 46 295 74 T 590 74 T 885 74 T 1180 74 T 1475 74 T 1770 74 L 1770 112 L 0 112 Z" fill="url(#fw-crimson)"/>
+      <path d="M 0 74 Q 147.5 46 295 74 T 590 74 T 885 74 T 1180 74 T 1475 74 T 1770 74" fill="none" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1.4"/>
+    </g>
+
+    <g class="wave-b">
+      <path d="M 0 82 Q 147.5 102 295 82 T 590 82 T 885 82 T 1180 82 T 1475 82 T 1770 82 L 1770 112 L 0 112 Z" fill="url(#fw-cyan)"/>
+      <path d="M 0 82 Q 147.5 102 295 82 T 590 82 T 885 82 T 1180 82 T 1475 82 T 1770 82" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2"/>
+    </g>
+
+    <!-- Centered Brand Signoff -->
+    <circle class="beacon-dot" cx="442" cy="33" r="4" fill="#10B981"/>
+    <text x="598" y="38" text-anchor="middle" fill="#FAFAFA" class="sans" font-size="16" font-weight="700" letter-spacing="0.4">@CoriosMwRaw  ·  Koryx-Systems</text>
+    <text x="590" y="59" text-anchor="middle" fill="#A1A1AA" class="mono" font-size="11.2">Confiabilidad, velocidad y diseño de ingeniería  —  Disponible para empleo y proyectos</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1178.5" height="110.5" rx="14" fill="none" stroke="#262626" stroke-width="1.5"/>
+</svg>

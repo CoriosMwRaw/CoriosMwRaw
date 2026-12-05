@@ -1,214 +1,324 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 520" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 480" width="1180" height="480" role="img" aria-label="CoriosMwRaw — Software Engineer, Systems Architect &amp; Founder at Koryx-Systems">
   <defs>
-    <!-- Background Gradient -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060911"/>
-      <stop offset="50%" stop-color="#0b1322"/>
-      <stop offset="100%" stop-color="#080e1a"/>
+    <style><![CDATA[
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes crimsonPulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      @keyframes radarExpand {
+        0% { transform: scale(0.85); opacity: 0.75; }
+        100% { transform: scale(1.75); opacity: 0; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(-40px); opacity: 0; }
+        12% { opacity: 0.55; }
+        88% { opacity: 0.55; }
+        100% { transform: translateY(485px); opacity: 0; }
+      }
+      @keyframes topBeam {
+        0% { transform: translateX(-340px); }
+        100% { transform: translateX(1260px); }
+      }
+      @keyframes dotBreathe {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes borderShimmer {
+        0%, 100% { stroke-opacity: 0.28; }
+        50% { stroke-opacity: 0.78; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1; }
+      }
+
+      .emblem-accent { animation: crimsonPulse 3.4s ease-in-out infinite; }
+      .radar-ring { transform-box: fill-box; transform-origin: center; animation: radarExpand 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .scanline { animation: scanSweep 9s linear infinite; }
+      .top-beam { animation: topBeam 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .cursor-block { animation: cursorBlink 1.05s steps(1, end) infinite; }
+      .emblem-frame { animation: borderShimmer 4.2s ease-in-out infinite; }
+      .dot-1 { animation: dotBreathe 3.2s ease-in-out 0s infinite; }
+      .dot-2 { animation: dotBreathe 3.2s ease-in-out 0.8s infinite; }
+      .dot-3 { animation: dotBreathe 3.2s ease-in-out 1.6s infinite; }
+      .dot-4 { animation: dotBreathe 3.2s ease-in-out 2.4s infinite; }
+      .live-dot { animation: statusPulse 2s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .emblem-accent, .radar-ring, .scanline, .top-beam, .cursor-block,
+        .emblem-frame, .dot-1, .dot-2, .dot-3, .dot-4, .live-dot { animation: none; }
+      }
+    ]]></style>
+
+    <linearGradient id="hb-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="52%" stop-color="#0F0F13"/>
+      <stop offset="100%" stop-color="#08080A"/>
     </linearGradient>
 
-    <!-- Card Gradient -->
-    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0f1b2e"/>
-      <stop offset="100%" stop-color="#0a1220"/>
+    <radialGradient id="hb-crimson-ambient" cx="18%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hb-cyan-ambient" cx="88%" cy="84%" r="42%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="hb-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#0D0D10"/>
     </linearGradient>
 
-    <!-- Terminal Gradient -->
-    <linearGradient id="termGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0d1728"/>
-      <stop offset="100%" stop-color="#080f1b"/>
+    <linearGradient id="hb-term" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121216"/>
+      <stop offset="100%" stop-color="#0B0B0E"/>
     </linearGradient>
 
-    <!-- Accent Gradient -->
-    <linearGradient id="cyanAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
+    <linearGradient id="hb-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="55%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
     </linearGradient>
 
-    <!-- Glow Filter -->
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    <linearGradient id="hb-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#E11D48" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hb-scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="hb-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272A" stroke-width="0.7" opacity="0.4"/>
+    </pattern>
+
+    <filter id="crimsonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
 
-    <!-- Subtle Grid Pattern -->
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#172338" stroke-width="0.75" opacity="0.45"/>
-    </pattern>
+    <filter id="crimsonGlowStrong" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="hb-outer-clip">
+      <rect x="0.75" y="0.75" width="1178.5" height="478.5" rx="14"/>
+    </clipPath>
+    <clipPath id="hb-left-clip">
+      <rect x="0" y="0" width="416" height="424" rx="10"/>
+    </clipPath>
+    <clipPath id="hb-right-clip">
+      <rect x="0" y="0" width="680" height="424" rx="10"/>
+    </clipPath>
   </defs>
 
-  <!-- Base Canvas -->
-  <rect width="1180" height="520" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Outer Obsidian Canvas -->
+  <g clip-path="url(#hb-outer-clip)">
+    <rect width="1180" height="480" fill="url(#hb-bg)"/>
+    <rect width="1180" height="480" fill="url(#hb-grid)"/>
+    <rect width="1180" height="480" fill="url(#hb-crimson-ambient)"/>
+    <rect width="1180" height="480" fill="url(#hb-cyan-ambient)"/>
 
-  <!-- Background Grid Texture -->
-  <rect width="1180" height="520" rx="14" fill="url(#grid)"/>
+    <!-- Subtle Vertical Scanline Sweep -->
+    <rect class="scanline" x="0" y="0" width="1180" height="28" fill="url(#hb-scan)"/>
 
-  <!-- Top Decorative Gradient Line -->
-  <rect x="0" y="0" width="1180" height="3" fill="url(#cyanAccent)"/>
+    <!-- Top Accent Rail + Traveling Kinetic Beam -->
+    <rect x="0" y="0" width="1180" height="2.5" fill="#27272A"/>
+    <rect class="top-beam" x="0" y="0" width="320" height="3" fill="url(#hb-beam)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1178.5" height="478.5" rx="14" fill="none" stroke="#27272A" stroke-width="1.5"/>
 
-  <!-- ==================== LEFT COLUMN: BRAND CARD ==================== -->
-  <g transform="translate(36, 32)">
-    <!-- Brand Box Container -->
-    <rect width="400" height="456" rx="10" fill="url(#cardGrad)" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- ==================== LEFT COLUMN: IDENTITY & BRAND CARD ==================== -->
+  <g transform="translate(32, 28)">
+    <g clip-path="url(#hb-left-clip)">
+      <rect width="416" height="424" fill="url(#hb-card)"/>
 
-    <!-- Window Dots -->
-    <circle cx="26" cy="24" r="5.5" fill="#ef4444"/>
-    <circle cx="44" cy="24" r="5.5" fill="#f59e0b"/>
-    <circle cx="62" cy="24" r="5.5" fill="#10b981"/>
+      <!-- Top Chrome Bar -->
+      <rect x="0" y="0" width="416" height="38" fill="#0B0B0D"/>
+      <line x1="0" y1="38" x2="416" y2="38" stroke="#262626" stroke-width="1"/>
+      <circle cx="20" cy="19" r="4.5" fill="#E11D48"/>
+      <circle cx="35" cy="19" r="4.5" fill="#3F3F46"/>
+      <circle cx="50" cy="19" r="4.5" fill="#22D3EE"/>
+      <text x="396" y="23" text-anchor="end" fill="#71717A" class="mono" font-size="10.5">node://koryx-core</text>
 
-    <!-- Terminal Title -->
-    <text x="375" y="28" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">node://corios-core</text>
-    <line x1="0" y1="44" x2="400" y2="44" stroke="#1e293b" stroke-width="1"/>
+      <!-- Identity Header + Official Koryx-Systems Vector Emblem -->
+      <g transform="translate(22, 56)">
+        <rect class="emblem-frame" x="0" y="0" width="72" height="72" rx="14" fill="#0A0A0A" stroke="#E11D48" stroke-width="1.2"/>
+        <!-- Official Koryx-Systems Geometric Emblem (Cat, Squirrel, Panda "K") -->
+        <g transform="translate(8 11) scale(0.108) translate(-278 -165)">
+          <g fill="#FAFAFA" fill-rule="evenodd">
+            <path d="M 408.00 303.00 L 408.00 305.50 L 420.50 317.00 L 422.00 316.75 Q 423.50 316.50 434.50 305.00 L 434.50 305.00 L 433.00 302.00 L 431.00 301.50 Q 429.00 301.00 420.00 301.00 Q 411.00 301.00 408.00 303.00 Z"/>
+            <path d="M 475.50 258.00 L 459.25 262.00 Q 443.00 266.00 439.00 270.00 Q 435.00 274.00 434.00 285.00 L 434.00 285.00 L 443.00 277.00 L 447.50 286.00 L 454.50 286.50 L 456.75 283.50 Q 459.00 280.50 458.50 271.50 L 458.50 271.50 L 464.25 269.00 Q 470.00 266.50 472.25 264.00 Q 474.50 261.50 475.50 258.00 Z"/>
+            <path d="M 367.00 258.00 L 367.75 260.25 Q 368.50 262.50 370.50 264.50 Q 372.50 266.50 383.50 271.50 L 383.50 271.50 L 383.00 281.00 L 387.50 286.50 L 394.00 286.00 L 399.00 277.50 L 408.00 285.00 L 407.75 279.75 Q 407.50 274.50 403.75 270.50 Q 400.00 266.50 367.00 258.00 Z"/>
+            <path d="M 630.00 203.00 L 623.25 207.50 Q 616.50 212.00 609.50 220.25 Q 602.50 228.50 599.25 237.50 Q 596.00 246.50 594.50 266.00 L 594.50 266.00 L 434.00 429.50 L 430.00 435.00 Q 426.00 440.50 422.50 449.00 Q 419.00 457.50 417.50 467.00 L 417.50 467.00 L 416.00 540.50 L 398.50 523.50 L 398.00 407.50 L 396.75 400.75 Q 395.50 394.00 391.75 385.25 Q 388.00 376.50 380.50 367.75 Q 373.00 359.00 367.25 355.00 Q 361.50 351.00 357.00 349.00 Q 352.50 347.00 340.00 344.50 Q 327.50 342.00 296.50 342.50 L 296.50 342.50 L 310.25 354.25 Q 324.00 366.00 326.00 368.75 Q 328.00 371.50 331.50 379.75 Q 335.00 388.00 337.50 405.50 L 337.50 405.50 L 337.50 483.50 L 340.00 493.50 L 409.00 561.00 L 419.00 563.00 L 572.50 562.50 L 564.25 553.75 Q 556.00 545.00 543.00 542.50 L 543.00 542.50 L 545.25 536.00 Q 547.50 529.50 548.00 516.00 L 548.00 516.00 L 549.50 515.00 L 599.00 562.50 L 704.00 562.00 L 646.50 504.00 L 653.50 502.75 Q 660.50 501.50 671.75 498.00 Q 683.00 494.50 692.00 493.50 Q 701.00 492.50 709.75 488.00 Q 718.50 483.50 723.75 477.75 Q 729.00 472.00 732.75 465.50 Q 736.50 459.00 738.50 452.75 Q 740.50 446.50 741.00 438.50 Q 741.50 430.50 740.75 428.75 Q 740.00 427.00 733.50 421.75 Q 727.00 416.50 721.50 410.25 Q 716.00 404.00 712.75 392.25 Q 709.50 380.50 705.00 372.50 Q 700.50 364.50 694.00 358.50 Q 687.50 352.50 669.50 343.50 L 669.50 343.50 L 680.00 339.00 Q 690.50 334.50 698.25 326.25 Q 706.00 318.00 708.25 312.50 Q 710.50 307.00 707.50 298.25 Q 704.50 289.50 699.50 280.50 Q 694.50 271.50 688.75 264.00 Q 683.00 256.50 674.00 250.75 Q 665.00 245.00 657.25 243.00 Q 649.50 241.00 648.25 240.00 Q 647.00 239.00 630.00 203.00 Z M 460.50 430.50 L 463.50 432.50 Q 466.50 434.50 492.00 459.50 L 492.00 459.50 L 491.00 461.00 L 484.75 462.00 Q 478.50 463.00 475.25 464.75 Q 472.00 466.50 469.50 469.25 Q 467.00 472.00 464.50 478.50 L 464.50 478.50 L 467.25 479.00 Q 470.00 479.50 476.75 478.25 Q 483.50 477.00 493.50 477.75 Q 503.50 478.50 509.75 481.75 Q 516.00 485.00 520.00 490.00 Q 524.00 495.00 526.50 502.25 Q 529.00 509.50 529.00 516.25 Q 529.00 523.00 527.00 528.75 Q 525.00 534.50 518.00 543.00 L 518.00 543.00 L 436.50 542.50 L 437.50 462.00 L 440.75 455.00 Q 444.00 448.00 460.50 430.50 Z M 350.50 368.00 L 355.00 370.75 Q 359.50 373.50 363.25 377.25 Q 367.00 381.00 370.50 386.50 Q 374.00 392.00 378.00 404.50 L 378.00 404.50 L 378.00 503.50 L 357.00 482.50 L 356.50 400.00 L 355.00 390.25 Q 353.50 380.50 349.50 369.50 L 349.50 369.50 Z M 540.50 400.50 L 547.00 396.25 Q 553.50 392.00 580.50 379.00 L 580.50 379.00 L 592.50 391.50 L 600.50 380.00 L 597.50 372.25 Q 594.50 364.50 595.00 358.50 Q 595.50 352.50 599.00 348.25 Q 602.50 344.00 606.50 342.75 Q 610.50 341.50 615.50 343.00 Q 620.50 344.50 623.25 347.25 Q 626.00 350.00 628.00 358.25 Q 630.00 366.50 632.50 369.00 L 632.50 369.00 L 641.50 368.00 L 646.50 359.50 L 648.75 359.50 Q 651.00 359.50 658.75 361.50 Q 666.50 363.50 672.75 367.00 Q 679.00 370.50 682.25 374.00 Q 685.50 377.50 687.75 381.50 Q 690.00 385.50 692.00 394.50 Q 694.00 403.50 696.00 408.00 Q 698.00 412.50 702.75 418.75 Q 707.50 425.00 721.50 437.00 L 721.50 437.00 L 721.25 440.00 Q 721.00 443.00 719.25 448.50 Q 717.50 454.00 715.25 457.75 Q 713.00 461.50 706.75 466.75 Q 700.50 472.00 687.75 474.00 Q 675.00 476.00 662.75 480.00 Q 650.50 484.00 644.25 484.00 Q 638.00 484.00 633.00 482.50 Q 628.00 481.00 612.00 471.00 L 612.00 471.00 Z M 622.50 234.00 L 636.00 257.50 L 648.00 260.50 Q 660.00 263.50 666.50 269.00 Q 673.00 274.50 679.00 284.00 Q 685.00 293.50 687.50 299.75 Q 690.00 306.00 689.50 308.25 Q 689.00 310.50 684.25 314.75 Q 679.50 319.00 665.75 323.50 Q 652.00 328.00 641.00 335.00 L 641.00 335.00 L 635.00 331.00 Q 629.00 327.00 623.00 325.00 Q 617.00 323.00 611.50 323.00 Q 606.00 323.00 600.00 325.00 Q 594.00 327.00 591.00 329.00 Q 588.00 331.00 584.00 335.75 Q 580.00 340.50 578.50 343.75 Q 577.00 347.00 576.25 352.75 Q 575.50 358.50 573.00 361.50 L 573.00 361.50 L 531.50 382.50 L 522.75 390.25 Q 514.00 398.00 513.00 401.50 L 513.00 401.50 L 656.50 542.00 L 655.50 543.50 L 607.00 543.50 L 475.50 416.50 L 485.50 404.50 L 610.50 277.00 L 612.50 273.75 Q 614.50 270.50 615.00 259.00 Q 615.50 247.50 622.50 234.00 Z"/>
+            <path d="M 337.50 181.50 L 337.50 312.00 L 350.75 323.25 Q 364.00 334.50 374.00 341.25 Q 384.00 348.00 392.50 351.75 Q 401.00 355.50 417.50 359.00 L 417.50 359.00 L 418.00 409.50 L 425.25 402.75 Q 432.50 396.00 434.00 393.50 Q 435.50 391.00 437.50 356.50 L 437.50 356.50 L 446.50 353.50 Q 455.50 350.50 476.00 336.50 L 476.00 336.50 L 544.50 267.50 L 571.00 266.50 L 588.50 249.00 L 538.50 249.00 L 534.00 252.00 Q 529.50 255.00 504.50 280.00 L 504.50 280.00 L 503.00 181.00 L 450.50 228.00 L 440.00 225.50 Q 429.50 223.00 420.50 223.00 Q 411.50 223.00 392.00 228.00 L 392.00 228.00 L 341.50 183.50 Z M 356.50 224.50 L 358.50 224.00 L 387.50 250.00 L 399.75 246.25 Q 412.00 242.50 421.75 242.50 Q 431.50 242.50 455.00 250.00 L 455.00 250.00 L 483.50 224.50 L 484.00 301.50 L 472.00 313.00 Q 460.00 324.50 449.25 330.75 Q 438.50 337.00 434.50 338.00 Q 430.50 339.00 422.75 339.00 Q 415.00 339.00 407.00 336.50 Q 399.00 334.00 393.50 331.00 Q 388.00 328.00 356.50 303.50 L 356.50 303.50 Z"/>
+          </g>
+          <g class="emblem-accent" filter="url(#crimsonGlow)" fill="#E11D48" fill-rule="evenodd">
+            <path d="M 704.50 433.00 L 702.00 436.50 L 702.75 439.75 Q 703.50 443.00 707.75 446.75 Q 712.00 450.50 717.00 452.00 L 717.00 452.00 L 718.25 449.50 Q 719.50 447.00 721.00 437.00 L 721.00 437.00 L 716.75 434.75 Q 712.50 432.50 704.50 433.00 Z"/>
+            <path d="M 683.75 401.50 Q 681.00 398.50 678.75 397.75 Q 676.50 397.00 670.50 397.75 Q 664.50 398.50 661.25 400.50 Q 658.00 402.50 654.00 406.75 Q 650.00 411.00 648.50 413.75 Q 647.00 416.50 646.25 421.25 Q 645.50 426.00 646.50 430.50 Q 647.50 435.00 650.00 438.00 Q 652.50 441.00 656.00 442.50 Q 659.50 444.00 663.00 444.00 Q 666.50 444.00 668.75 443.25 Q 671.00 442.50 674.00 439.75 Q 677.00 437.00 678.75 431.50 Q 680.50 426.00 683.75 419.75 Q 687.00 413.50 686.75 409.00 Q 686.50 404.50 683.75 401.50 Z M 673.50 412.50 L 679.00 416.00 L 679.00 419.00 L 675.00 423.00 L 671.50 422.50 L 670.25 420.50 Q 669.00 418.50 669.00 416.50 L 669.00 416.50 Z"/>
+            <path d="M 647.50 276.50 Q 645.00 278.00 644.00 280.00 Q 643.00 282.00 643.00 284.75 Q 643.00 287.50 645.50 291.00 Q 648.00 294.50 650.75 295.75 Q 653.50 297.00 657.25 297.00 Q 661.00 297.00 668.00 293.50 L 668.00 293.50 L 667.75 289.00 Q 667.50 284.50 664.25 280.75 Q 661.00 277.00 658.75 276.00 Q 656.50 275.00 653.25 275.00 Q 650.00 275.00 647.50 276.50 Z"/>
+          </g>
+        </g>
 
-    <!-- Brand Emblem & Identity -->
-    <g transform="translate(24, 68)">
-      <!-- Cyber Hexagon Icon -->
-      <polygon points="32,4 60,18 60,50 32,64 4,50 4,18" fill="#0f233f" stroke="#38bdf8" stroke-width="1.8"/>
-      <polygon points="32,14 48,24 48,44 32,54 16,44 16,24" fill="#38bdf8" opacity="0.15"/>
-      <circle cx="32" cy="34" r="8" fill="#38bdf8"/>
+        <text x="88" y="25" fill="#FAFAFA" class="sans" font-size="25" font-weight="800" letter-spacing="0.4">CoriosMwRaw</text>
+        <text x="88" y="45" fill="#FB7185" class="mono" font-size="10.2" font-weight="700" letter-spacing="1.2">SOFTWARE ENGINEER &amp; ARCHITECT</text>
+        <text x="88" y="64" fill="#22D3EE" class="mono" font-size="10.2" font-weight="700" letter-spacing="1.0">FOUNDER @ KORYX-SYSTEMS</text>
+      </g>
 
-      <text x="76" y="32" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="900" letter-spacing="1.5">CORIOS</text>
-      <text x="76" y="52" fill="url(#cyanAccent)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">SYSTEMS ARCHITECTURE</text>
+      <!-- Value Pitch -->
+      <text x="22" y="154" fill="#A1A1AA" class="sans" font-size="12.5">Shipping offline-first enterprise software, local AI</text>
+      <text x="22" y="173" fill="#A1A1AA" class="sans" font-size="12.5">assistants, IoT telemetry &amp; 60 FPS 3D web experiences.</text>
+
+      <!-- 4 Domain Capability Pills -->
+      <g transform="translate(22, 194)">
+        <rect x="0" y="0" width="372" height="34" rx="7" fill="#0B0B0E" stroke="#262626" stroke-width="1"/>
+        <circle class="dot-1" cx="15" cy="17" r="3.8" fill="#E11D48"/>
+        <text x="29" y="21" fill="#FAFAFA" class="mono" font-size="10.8" font-weight="700">OFFLINE-FIRST APPS</text>
+        <text x="358" y="21" text-anchor="end" fill="#FB7185" class="mono" font-size="10">Flutter · SQLite/PG</text>
+
+        <rect x="0" y="42" width="372" height="34" rx="7" fill="#0B0B0E" stroke="#262626" stroke-width="1"/>
+        <circle class="dot-2" cx="15" cy="59" r="3.8" fill="#22D3EE"/>
+        <text x="29" y="63" fill="#FAFAFA" class="mono" font-size="10.8" font-weight="700">BACKEND &amp; DATA SYNC</text>
+        <text x="358" y="63" text-anchor="end" fill="#22D3EE" class="mono" font-size="10">Python · FastAPI</text>
+
+        <rect x="0" y="84" width="372" height="34" rx="7" fill="#0B0B0E" stroke="#262626" stroke-width="1"/>
+        <circle class="dot-3" cx="15" cy="101" r="3.8" fill="#FB7185"/>
+        <text x="29" y="105" fill="#FAFAFA" class="mono" font-size="10.8" font-weight="700">WEB &amp; 3D PRODUCT UI</text>
+        <text x="358" y="105" text-anchor="end" fill="#FB7185" class="mono" font-size="10">React · Next · Three</text>
+
+        <rect x="0" y="126" width="372" height="34" rx="7" fill="#0B0B0E" stroke="#262626" stroke-width="1"/>
+        <circle class="dot-4" cx="15" cy="143" r="3.8" fill="#34D399"/>
+        <text x="29" y="147" fill="#FAFAFA" class="mono" font-size="10.8" font-weight="700">LOCAL AI &amp; EDGE IOT</text>
+        <text x="358" y="147" text-anchor="end" fill="#34D399" class="mono" font-size="10">Ollama · ESP32</text>
+      </g>
+
+      <!-- Bottom Availability Strip -->
+      <rect x="0" y="384" width="416" height="40" fill="#09090B"/>
+      <line x1="0" y1="384" x2="416" y2="384" stroke="#262626" stroke-width="1"/>
+      <circle class="radar-ring" cx="22" cy="404" r="6" fill="none" stroke="#10B981" stroke-width="1.5"/>
+      <circle class="live-dot" cx="22" cy="404" r="3.8" fill="#10B981"/>
+      <text x="37" y="408" fill="#D4D4D8" class="mono" font-size="10.2" font-weight="600">AVAILABLE FOR ENGINEERING ROLES &amp; CUSTOM BUILDS</text>
     </g>
-
-    <!-- Bio / Mission Teaser -->
-    <text x="24" y="165" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400">
-      Engineering mission-critical industrial software,
-    </text>
-    <text x="24" y="185" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400">
-      high-performance mobile apps &amp; fault-tolerant
-    </text>
-    <text x="24" y="205" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400">
-      offline-first data ecosystems.
-    </text>
-
-    <!-- Feature Pill Badges -->
-    <g transform="translate(24, 230)">
-      <!-- Badge 1: Offline-First -->
-      <rect x="0" y="0" width="352" height="34" rx="6" fill="#0b1728" stroke="#1e293b" stroke-width="1"/>
-      <circle cx="16" cy="17" r="4" fill="#10b981"/>
-      <text x="32" y="21" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600">OFFLINE-FIRST ARCHITECTURE</text>
-      <text x="336" y="21" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">SQLite</text>
-
-      <!-- Badge 2: Industrial CMMS -->
-      <rect x="0" y="44" width="352" height="34" rx="6" fill="#0b1728" stroke="#1e293b" stroke-width="1"/>
-      <circle cx="16" cy="61" r="4" fill="#38bdf8"/>
-      <text x="32" y="65" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600">INDUSTRIAL MAINTENANCE</text>
-      <text x="336" y="65" text-anchor="end" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">ISO 14224</text>
-
-      <!-- Badge 3: Mobile & Desktop -->
-      <rect x="0" y="88" width="352" height="34" rx="6" fill="#0b1728" stroke="#1e293b" stroke-width="1"/>
-      <circle cx="16" cy="105" r="4" fill="#f59e0b"/>
-      <text x="32" y="109" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600">FLUTTER &amp; JAVA ENGINES</text>
-      <text x="336" y="109" text-anchor="end" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">Dual-Stack</text>
-
-      <!-- Badge 4: Cryptography & Security -->
-      <rect x="0" y="132" width="352" height="34" rx="6" fill="#0b1728" stroke="#1e293b" stroke-width="1"/>
-      <circle cx="16" cy="149" r="4" fill="#a855f7"/>
-      <text x="32" y="153" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600">SHA-256 ZERO-TRUST SYNC</text>
-      <text x="336" y="153" text-anchor="end" fill="#a855f7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">CBM Rules</text>
-    </g>
-
-    <!-- Bottom Ticker -->
-    <rect x="0" y="420" width="400" height="36" rx="0 0 10 10" fill="#060c16"/>
-    <line x1="0" y1="420" x2="400" y2="420" stroke="#1e293b" stroke-width="1"/>
-    <circle cx="20" cy="438" r="4" fill="#10b981"/>
-    <text x="32" y="442" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">STATUS: ALL INDUSTRIAL SYSTEMS OPERATIONAL</text>
+    <rect x="0.5" y="0.5" width="415" height="423" rx="10" fill="none" stroke="#262626" stroke-width="1.2"/>
   </g>
 
-  <!-- ==================== RIGHT COLUMN: NEOVIM TERMINAL ==================== -->
-  <g transform="translate(460, 32)">
-    <!-- Terminal Container -->
-    <rect width="684" height="456" rx="10" fill="url(#termGrad)" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- ==================== RIGHT COLUMN: NEOVIM PROFILE TERMINAL ==================== -->
+  <g transform="translate(468, 28)">
+    <g clip-path="url(#hb-right-clip)">
+      <rect width="680" height="424" fill="url(#hb-term)"/>
 
-    <!-- Terminal Header Bar -->
-    <rect x="0" y="0" width="684" height="44" rx="10 10 0 0" fill="#09111e"/>
-    <line x1="0" y1="44" x2="684" y2="44" stroke="#1e293b" stroke-width="1"/>
+      <!-- Terminal Chrome Header -->
+      <rect x="0" y="0" width="680" height="38" fill="#0B0B0D"/>
+      <line x1="0" y1="38" x2="680" y2="38" stroke="#262626" stroke-width="1"/>
+      <circle cx="20" cy="19" r="4.5" fill="#E11D48"/>
+      <circle cx="35" cy="19" r="4.5" fill="#F59E0B"/>
+      <circle cx="50" cy="19" r="4.5" fill="#10B981"/>
 
-    <!-- Terminal Window Controls -->
-    <circle cx="22" cy="22" r="5" fill="#ef4444"/>
-    <circle cx="38" cy="22" r="5" fill="#f59e0b"/>
-    <circle cx="54" cy="22" r="5" fill="#10b981"/>
+      <!-- Active Tab -->
+      <rect x="70" y="7" width="128" height="24" rx="5" fill="#16161A" stroke="#27272A" stroke-width="1"/>
+      <rect x="70" y="7" width="128" height="2" rx="1" fill="#E11D48"/>
+      <text x="134" y="23" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11" font-weight="600">profile.yaml</text>
 
-    <!-- Tab Info -->
-    <rect x="74" y="10" width="130" height="24" rx="4" fill="#13233c" stroke="#253858" stroke-width="0.8"/>
-    <text x="139" y="26" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600">profile.yaml</text>
+      <!-- Secondary Ghost Tab -->
+      <text x="220" y="23" fill="#52525B" class="mono" font-size="10.5">koryx-stack.toml</text>
 
-    <!-- Tag Badge -->
-    <rect x="530" y="10" width="138" height="24" rx="12" fill="#38bdf8" opacity="0.12" stroke="#38bdf8" stroke-width="0.8"/>
-    <text x="599" y="26" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700">@CoriosMwRaw</text>
+      <!-- Handle Pill -->
+      <rect x="536" y="8" width="128" height="22" rx="11" fill="#E11D48" fill-opacity="0.14" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="600" y="22.5" text-anchor="middle" fill="#FB7185" class="mono" font-size="10.8" font-weight="700">@CoriosMwRaw</text>
 
-    <!-- Code Content Area -->
-    <g transform="translate(0, 52)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.2" letter-spacing="0.2">
-      <!-- Line 1 -->
-      <text x="32" y="20" text-anchor="end" fill="#475569"> 1</text>
-      <text x="50" y="20"><tspan fill="#38bdf8" font-weight="700">developer_profile:</tspan></text>
+      <!-- YAML Code Area (fixed value column x=160 for crisp alignment) -->
+      <g transform="translate(0, 48)" class="mono" font-size="11.8">
+        <text x="32" y="18" text-anchor="end" fill="#52525B"> 1</text>
+        <text x="48" y="18" fill="#E11D48" font-weight="700">engineer:</text>
 
-      <!-- Line 2 -->
-      <text x="32" y="42" text-anchor="end" fill="#475569"> 2</text>
-      <text x="68" y="42"><tspan fill="#64748b">handle: </tspan><tspan fill="#f8fafc">CoriosMwRaw</tspan></text>
+        <text x="32" y="40" text-anchor="end" fill="#52525B"> 2</text>
+        <text x="64" y="40" fill="#71717A">handle:</text>
+        <text x="160" y="40" fill="#FAFAFA" font-weight="600">"CoriosMwRaw"</text>
 
-      <!-- Line 3 -->
-      <text x="32" y="64" text-anchor="end" fill="#475569"> 3</text>
-      <text x="68" y="64"><tspan fill="#64748b">role: </tspan><tspan fill="#f8fafc">Software Engineer &amp; Systems Architect</tspan></text>
+        <text x="32" y="62" text-anchor="end" fill="#52525B"> 3</text>
+        <text x="64" y="62" fill="#71717A">role:</text>
+        <text x="160" y="62" fill="#FAFAFA">"Software Engineer &amp; Systems Architect"</text>
 
-      <!-- Line 4 -->
-      <text x="32" y="86" text-anchor="end" fill="#475569"> 4</text>
-      <text x="68" y="86"><tspan fill="#64748b">specialization: </tspan><tspan fill="#34d399">Industrial Tech · Mission-Critical Apps</tspan></text>
+        <text x="32" y="84" text-anchor="end" fill="#52525B"> 4</text>
+        <text x="64" y="84" fill="#71717A">venture:</text>
+        <text x="160" y="84"><tspan fill="#FB7185" font-weight="700">"Koryx-Systems"</tspan><tspan fill="#71717A"> # Launching Tech Startup</tspan></text>
 
-      <!-- Line 5 -->
-      <text x="32" y="108" text-anchor="end" fill="#475569"> 5</text>
-      <text x="68" y="108"><tspan fill="#64748b">mobile_stack: </tspan><tspan fill="#38bdf8">Flutter · Dart · Android SDK</tspan></text>
+        <text x="32" y="106" text-anchor="end" fill="#52525B"> 5</text>
+        <text x="64" y="106" fill="#71717A">apps_ui:</text>
+        <text x="160" y="106" fill="#22D3EE">["Flutter Desktop/Mobile", "Electron", "PyWebView"]</text>
 
-      <!-- Line 6 -->
-      <text x="32" y="130" text-anchor="end" fill="#475569"> 6</text>
-      <text x="68" y="130"><tspan fill="#64748b">desktop_backend: </tspan><tspan fill="#818cf8">Java SE · MySQL · Swing · REST</tspan></text>
+        <text x="32" y="128" text-anchor="end" fill="#52525B"> 6</text>
+        <text x="64" y="128" fill="#71717A">backend:</text>
+        <text x="160" y="128" fill="#FAFAFA">["Python", "FastAPI", "PostgreSQL", "SQLite WAL"]</text>
 
-      <!-- Line 7 -->
-      <text x="32" y="152" text-anchor="end" fill="#475569"> 7</text>
-      <text x="68" y="152"><tspan fill="#64748b">architecture: </tspan><tspan fill="#f59e0b">Offline-First · Resilient Two-Way Sync</tspan></text>
+        <text x="32" y="150" text-anchor="end" fill="#52525B"> 7</text>
+        <text x="64" y="150" fill="#71717A">web_3d:</text>
+        <text x="160" y="150" fill="#FB7185">["React 19", "Next.js 16", "Tailwind v4", "Three.js"]</text>
 
-      <!-- Line 8 -->
-      <text x="32" y="174" text-anchor="end" fill="#475569"> 8</text>
-      <text x="68" y="174"><tspan fill="#64748b">standards: </tspan><tspan fill="#38bdf8">ISO 14224 · CBM Monotonicity · LOTO</tspan></text>
+        <text x="32" y="172" text-anchor="end" fill="#52525B"> 8</text>
+        <text x="64" y="172" fill="#71717A">ai_iot:</text>
+        <text x="160" y="172" fill="#34D399">["Ollama", "faster-whisper", "Piper TTS", "ESP32"]</text>
 
-      <!-- Line 9 -->
-      <text x="32" y="196" text-anchor="end" fill="#475569"> 9</text>
-      <text x="68" y="196"><tspan fill="#64748b">storage_cloud: </tspan><tspan fill="#f8fafc">MySQL · SQLite · Cloudinary API</tspan></text>
+        <text x="32" y="194" text-anchor="end" fill="#52525B"> 9</text>
+        <text x="64" y="194" fill="#71717A">shipped:</text>
+        <text x="160" y="194" fill="#FAFAFA">["Corios CMMS v2", "Edén Rosa", "OpenCV Studio"]</text>
 
-      <!-- Line 10 -->
-      <text x="32" y="218" text-anchor="end" fill="#475569">10</text>
-      <text x="68" y="218"><tspan fill="#64748b">flagship_suite: </tspan><tspan fill="#34d399">Corios CMMS (Mobile &amp; Desktop)</tspan></text>
+        <text x="32" y="216" text-anchor="end" fill="#52525B">10</text>
+        <text x="64" y="216" fill="#71717A">active_rd:</text>
+        <text x="160" y="216" fill="#22D3EE">["Kory Offline AI Tutor", "AgroSpectra GIS/IoT"]</text>
 
-      <!-- Line 11 -->
-      <text x="32" y="240" text-anchor="end" fill="#475569">11</text>
-      <text x="68" y="240"><tspan fill="#64748b">ecosystem: </tspan><tspan fill="#f8fafc">Admin Panel · Gym System · OpenCV Studio</tspan></text>
+        <text x="32" y="238" text-anchor="end" fill="#52525B">11</text>
+        <text x="64" y="238" fill="#71717A">standards:</text>
+        <text x="160" y="238" fill="#A1A1AA">["Offline-First Sync", "ISO 14224", "LOTO", "RBAC"]</text>
 
-      <!-- Line 12 -->
-      <text x="32" y="262" text-anchor="end" fill="#475569">12</text>
-      <text x="68" y="262"><tspan fill="#64748b">location: </tspan><tspan fill="#f8fafc">Mexico 🇲🇽 (UTC-6)</tspan></text>
+        <text x="32" y="260" text-anchor="end" fill="#52525B">12</text>
+        <text x="64" y="260" fill="#71717A">location:</text>
+        <text x="160" y="260" fill="#FAFAFA">"Mexico (UTC-6) · Remote Worldwide"</text>
 
-      <!-- Line 13 -->
-      <text x="32" y="284" text-anchor="end" fill="#475569">13</text>
-      <text x="68" y="284"><tspan fill="#64748b">motto: </tspan><tspan fill="#f59e0b">"Engineering Reliability by Design"</tspan></text>
+        <text x="32" y="282" text-anchor="end" fill="#52525B">13</text>
+        <text x="64" y="282" fill="#71717A">languages:</text>
+        <text x="160" y="282" fill="#FAFAFA">["Spanish", "English"]</text>
 
-      <!-- Line 14 -->
-      <text x="32" y="306" text-anchor="end" fill="#475569">14</text>
-      <text x="68" y="306"><tspan fill="#64748b">status: </tspan><tspan fill="#10b981">● In Active Development</tspan></text>
+        <!-- Active Highlighted Line 14 -->
+        <rect x="40" y="291" width="632" height="23" rx="3" fill="#E11D48" fill-opacity="0.08"/>
+        <text x="32" y="306" text-anchor="end" fill="#E11D48" font-weight="700">14</text>
+        <text x="64" y="306" fill="#71717A">status:</text>
+        <text x="160" y="306" fill="#34D399" font-weight="700">"● Open to Roles &amp; Custom Projects"</text>
+        <rect class="cursor-block" x="412" y="295" width="7.5" height="14.5" rx="1" fill="#22D3EE"/>
+      </g>
+
+      <!-- Neovim Statusline -->
+      <rect x="0" y="384" width="680" height="40" fill="#09090B"/>
+      <line x1="0" y1="384" x2="680" y2="384" stroke="#262626" stroke-width="1"/>
+      <rect x="14" y="394" width="62" height="20" rx="4" fill="#E11D48"/>
+      <text x="45" y="407.5" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="10.2" font-weight="800">NORMAL</text>
+      <rect x="84" y="394" width="54" height="20" rx="4" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+      <text x="111" y="407.5" text-anchor="middle" fill="#22D3EE" class="mono" font-size="10" font-weight="700">main</text>
+      <text x="150" y="408" fill="#E4E4E7" class="mono" font-size="10.8" font-weight="600">profile.yaml</text>
+      <text x="252" y="408" fill="#71717A" class="mono" font-size="10.2">[utf-8]</text>
+      <text x="664" y="408" text-anchor="end" fill="#71717A" class="mono" font-size="10.2">14L · Koryx-Systems · 14:42</text>
     </g>
-
-    <!-- Neovim Statusline -->
-    <rect x="0" y="420" width="684" height="36" rx="0 0 10 10" fill="#09111e"/>
-    <line x1="0" y1="420" x2="684" y2="420" stroke="#1e293b" stroke-width="1"/>
-
-    <!-- Status Mode Pill -->
-    <rect x="12" y="428" width="64" height="20" rx="3" fill="#38bdf8"/>
-    <text x="44" y="442" text-anchor="middle" fill="#060c16" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="900">NORMAL</text>
-
-    <!-- File info -->
-    <text x="88" y="442" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600">profile.yaml</text>
-    <text x="210" y="442" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">[utf-8]</text>
-    <text x="668" y="442" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5">14L, 560B   100%   14:1</text>
+    <rect x="0.5" y="0.5" width="679" height="423" rx="10" fill="none" stroke="#262626" stroke-width="1.2"/>
   </g>
 </svg>

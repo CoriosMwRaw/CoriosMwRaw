@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 24" width="1180" height="24" role="presentation" aria-hidden="true">
+  <defs>
+    <style><![CDATA[
+      @keyframes pulseSlideLeft {
+        0% { transform: translateX(0px); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(-540px); opacity: 0; }
+      }
+      @keyframes pulseSlideRight {
+        0% { transform: translateX(0px); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(540px); opacity: 0; }
+      }
+      @keyframes nodeGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      .beam-l { animation: pulseSlideLeft 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .beam-r { animation: pulseSlideRight 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .center-node { animation: nodeGlow 2.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .beam-l, .beam-r, .center-node { animation: none; }
+      }
+    ]]></style>
+    <linearGradient id="div-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E11D48" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="div-clip">
+      <rect x="0" y="0" width="1180" height="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#div-clip)">
+    <line x1="16" y1="12" x2="1164" y2="12" stroke="#27272A" stroke-width="1.2"/>
+    <rect class="beam-l" x="510" y="11" width="160" height="2.2" rx="1.1" fill="url(#div-l)"/>
+    <rect class="beam-r" x="510" y="11" width="160" height="2.2" rx="1.1" fill="url(#div-r)"/>
+    <polygon class="center-node" points="590,5 597,12 590,19 583,12" fill="#0A0A0A" stroke="#E11D48" stroke-width="1.6"/>
+    <circle class="center-node" cx="590" cy="12" r="2.2" fill="#22D3EE"/>
+  </g>
+</svg>
