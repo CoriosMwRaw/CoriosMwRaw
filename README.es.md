@@ -24,7 +24,7 @@
   </a>
   &nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx-systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Correo Electrónico" />
+    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Correo Electrónico" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Estado-Disponible%20para%20Empleo%20y%20Proyectos-10B981?style=for-the-badge&labelColor=0A0A0A" alt="Disponible para Empleo y Proyectos a la Medida" />
@@ -133,7 +133,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx-systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Enviar correo electrónico" />
+    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Enviar correo electrónico" />
   </a>
 
   <br><br>

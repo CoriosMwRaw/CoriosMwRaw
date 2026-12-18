@@ -24,7 +24,7 @@
   </a>
   &nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Email-ardilla%40koryx-systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Status-Open%20to%20Roles%20%26%20Projects-10B981?style=for-the-badge&labelColor=0A0A0A" alt="Open to Roles and Custom Projects" />
@@ -133,7 +133,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Email-ardilla%40koryx-systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Send Email" />
+    <img src="https://img.shields.io/badge/Email-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Send Email" />
   </a>
 
   <br><br>
