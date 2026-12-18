@@ -23,8 +23,8 @@
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:themastercorios@gmail.com">
-    <img src="https://img.shields.io/badge/Correo-themastercorios%40gmail.com-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo Electrónico" />
+  <a href="mailto:ardilla@koryx-systems.com">
+    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx-systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Correo Electrónico" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Estado-Disponible%20para%20Empleo%20y%20Proyectos-10B981?style=for-the-badge&labelColor=0A0A0A" alt="Disponible para Empleo y Proyectos a la Medida" />
@@ -132,8 +132,8 @@
     <img src="https://img.shields.io/badge/LinkedIn-Enviar%20Mensaje-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Enviar mensaje por LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:themastercorios@gmail.com">
-    <img src="https://img.shields.io/badge/Correo-themastercorios%40gmail.com-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar correo electrónico" />
+  <a href="mailto:ardilla@koryx-systems.com">
+    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx-systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Enviar correo electrónico" />
   </a>
 
   <br><br>
