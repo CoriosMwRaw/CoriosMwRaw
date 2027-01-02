@@ -19,12 +19,16 @@
   <br><br>
 
   <!-- BARRA DE CONTACTO DIRECTO Y ESTADO -->
+  <a href="https://koryx-systems.com/portafolio/ardilla">
+    <img src="https://img.shields.io/badge/Portafolio-koryx--systems.com-E11D48?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/c%C3%A9sar-alberto-l%C3%B3pez-mart%C3%ADnez-446218294/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Correo Electrónico" />
+    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx--systems.com-27272A?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Correo Electrónico" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Estado-Disponible%20para%20Empleo%20y%20Proyectos-10B981?style=for-the-badge&labelColor=0A0A0A" alt="Disponible para Empleo y Proyectos a la Medida" />
@@ -56,7 +60,9 @@
 
 <br>
 
-> **Koryx-Systems** es la startup de ingeniería y stack tecnológico que estoy iniciando para diseñar, desarrollar y desplegar software a la medida, plataformas SaaS, aplicaciones multiplataforma y experiencias web 3D para empresas que buscan confiabilidad real en producción y diseño pulido sin plantillas genéricas.
+> **Koryx-Systems** es el estudio de ingeniería que cofundé en Arandas, Jalisco, México para diseñar, desarrollar y desplegar software a la medida, plataformas SaaS, aplicaciones multiplataforma y experiencias web 3D para empresas que buscan confiabilidad real en producción y diseño pulido sin plantillas genéricas.
+>
+> Explora **[koryx-systems.com](https://koryx-systems.com)** · **[Mi Portafolio](https://koryx-systems.com/portafolio/ardilla)** · **[Corios CMMS](https://koryx-systems.com/corios-cmms)** · **[Koryx Nadir](https://koryx-systems.com/koryx-nadir)**
 
 <br>
 
@@ -66,11 +72,11 @@
 
 | Sistema | Dominio y Stack | Arquitectura e Impacto Real | Acceso |
 | :--- | :--- | :--- | :---: |
-| **Corios CMMS Desktop v2** | **CMMS Industrial / Escritorio**<br>`Flutter Desktop` · `Dart` · `SQLite FFI` · `PostgreSQL (Aiven)` | Plataforma de mantenimiento industrial 100% offline-first con sincronización delta bidireccional, taxonomía ISO 14224, bloqueos de seguridad LOTO, kiosko QR/BOM, analítica MTBF/MTTR, RBAC y bitácora criptográfica SHA-256. | [![Releases](https://img.shields.io/badge/Descargas-P%C3%BAblicas-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/cmms-desktop-releases) |
+| **Corios CMMS Desktop v2** | **CMMS Industrial / Escritorio**<br>`Flutter Desktop` · `Dart` · `SQLite FFI` · `PostgreSQL (Aiven)` | Plataforma de mantenimiento industrial 100% offline-first con sincronización delta bidireccional, taxonomía ISO 14224, bloqueos de seguridad LOTO, kiosko QR/BOM, analítica MTBF/MTTR, RBAC y bitácora criptográfica SHA-256. | [![Corios CMMS](https://img.shields.io/badge/Web-Corios%20CMMS-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://koryx-systems.com/corios-cmms) |
 | **Edén Rosa Software** | **Punto de Venta, ERP y E-Commerce**<br>`Python` · `FastAPI` · `Next.js 16` · `PyWebView` · `SQLite` · `PostgreSQL` · `Tailwind CSS` | Suite comercial entregada en producción: punto de venta táctil de escritorio con cobro en menos de 3 segundos, taller floral con Kanban/BOM, inventario multialmacén, cortes de caja auditables y tienda web PWA en Next.js con Mercado Pago. | [![Releases](https://img.shields.io/badge/Descargas-P%C3%BAblicas-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/eden-rosa-releases) |
 | **OpenCV Studio** | **Software de Escritorio Open Source**<br>`Electron` · `Vanilla JS` · `HTML5 / CSS3` · `Parser OpenXML / PDF` | Creador de currículums libre, 100% offline y optimizado para filtros ATS (MIT). Incluye extractor heurístico de PDF/DOCX, auditoría ATS animada de 48 parámetros, 6 plantillas ejecutivas, interfaz bilingüe e instalador firmado para Windows. | [![Open Source](https://img.shields.io/badge/C%C3%B3digo-Open%20Source-22D3EE?style=flat-square&logo=github&logoColor=0A0A0A)](https://github.com/CoriosMwRaw/opencv-studio) |
 | **Kory** | **Asistente de Voz con IA Offline**<br>`Flutter Desktop` · `Python` · `FastAPI` · `Ollama / llama.cpp` · `faster-whisper` · `Piper TTS` · `SQLite` | Tutor de inglés técnico 100% privado integrado al flujo de trabajo de programadores. Ventana flotante sin bordes y siempre visible con pipeline de voz continuo manos libres (VAD + wake-word + LLM local + TTS neuronal + evaluación de pronunciación). | ![Privado en Desarrollo](https://img.shields.io/badge/Privado-En%20Desarrollo-27272A?style=flat-square) |
-| **AgroSpectra** | **AgriTech Satelital e IoT Edge**<br>`Python` · `Sentinel-2` · `Google Earth Engine` · `Streamlit` · `ESP32` · `GeoJSON` | Monitoreo multiespectral satelital y zonificación inteligente de cosechas parciales combinado con nodos sensores ESP32 de suelo y microclima diseñados para zonas agrícolas con conectividad limitada. | ![Privado I+D](https://img.shields.io/badge/Privado-I%2BD%20Activo-27272A?style=flat-square) |
+| **Koryx Nadir** | **AgriTech · Hidrología 3D**<br>`Vigor Satelital` · `Relieve y Agua 3D` · `Bitácora de Campo` | Plataforma propia de inteligencia agrícola para productores y agrónomos en México: monitoreo de vigor vegetal, simulación 3D de lluvia y drenaje natural, comparativa de 4 fechas y control financiero por hectárea. | [![Koryx Nadir](https://img.shields.io/badge/Web-Koryx%20Nadir-4ADE80?style=flat-square&labelColor=07120D)](https://koryx-systems.com/koryx-nadir) |
 
 <br>
 
@@ -128,12 +134,16 @@
 
 <br>
 
+  <a href="https://koryx-systems.com/portafolio/ardilla">
+    <img src="https://img.shields.io/badge/Portafolio-koryx--systems.com-E11D48?style=for-the-badge&logo=vercel&logoColor=white" alt="Ver portafolio en Koryx Systems" />
+  </a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/c%C3%A9sar-alberto-l%C3%B3pez-mart%C3%ADnez-446218294/">
     <img src="https://img.shields.io/badge/LinkedIn-Enviar%20Mensaje-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Enviar mensaje por LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Enviar correo electrónico" />
+    <img src="https://img.shields.io/badge/Correo-ardilla%40koryx--systems.com-27272A?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Enviar correo electrónico" />
   </a>
 
   <br><br>

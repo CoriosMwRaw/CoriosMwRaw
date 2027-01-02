@@ -19,12 +19,16 @@
   <br><br>
 
   <!-- PRIMARY CONVERSION & STATUS STRIP -->
+  <a href="https://koryx-systems.com/portafolio/ardilla">
+    <img src="https://img.shields.io/badge/Portfolio-koryx--systems.com-E11D48?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/c%C3%A9sar-alberto-l%C3%B3pez-mart%C3%ADnez-446218294/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Email-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-ardilla%40koryx--systems.com-27272A?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Status-Open%20to%20Roles%20%26%20Projects-10B981?style=for-the-badge&labelColor=0A0A0A" alt="Open to Roles and Custom Projects" />
@@ -56,7 +60,9 @@
 
 <br>
 
-> **Koryx-Systems** is the engineering startup and technology stack I am currently launching to design, build, and deploy bespoke software, SaaS platforms, native cross-platform apps, and high-impact web/3D experiences for businesses that need production-grade reliability without generic templates.
+> **Koryx-Systems** is the engineering studio I co-founded in Arandas, Jalisco, Mexico to design, build, and deploy bespoke software, SaaS platforms, native cross-platform apps, and high-impact web/3D experiences for businesses that need production-grade reliability without generic templates.
+>
+> Explore **[koryx-systems.com](https://koryx-systems.com)** · **[My Portfolio](https://koryx-systems.com/portafolio/ardilla)** · **[Corios CMMS](https://koryx-systems.com/corios-cmms)** · **[Koryx Nadir](https://koryx-systems.com/koryx-nadir)**
 
 <br>
 
@@ -66,11 +72,11 @@
 
 | System | Domain &amp; Stack | Architecture &amp; Real-World Impact | Access |
 | :--- | :--- | :--- | :---: |
-| **Corios CMMS Desktop v2** | **Industrial CMMS / Desktop**<br>`Flutter Desktop` · `Dart` · `SQLite FFI` · `PostgreSQL (Aiven)` | Pure offline-first plant maintenance platform with bidirectional delta sync, ISO 14224 failure taxonomy, LOTO safety locks, BOM/QR kiosk, MTBF/MTTR analytics, RBAC, and SHA-256 audit logging. | [![Releases](https://img.shields.io/badge/Releases-Public-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/cmms-desktop-releases) |
+| **Corios CMMS Desktop v2** | **Industrial CMMS / Desktop**<br>`Flutter Desktop` · `Dart` · `SQLite FFI` · `PostgreSQL (Aiven)` | Pure offline-first plant maintenance platform with bidirectional delta sync, ISO 14224 failure taxonomy, LOTO safety locks, BOM/QR kiosk, MTBF/MTTR analytics, RBAC, and SHA-256 audit logging. | [![Corios CMMS](https://img.shields.io/badge/Website-Corios%20CMMS-E11D48?style=flat-square&logo=vercel&logoColor=white)](https://koryx-systems.com/corios-cmms) |
 | **Edén Rosa Software** | **Retail POS, ERP &amp; E-Commerce**<br>`Python` · `FastAPI` · `Next.js 16` · `PyWebView` · `SQLite` · `PostgreSQL` · `Tailwind CSS` | Full commercial suite delivered to production: touch POS desktop terminal with sub-3-second checkout, floral workshop BOM Kanban, multi-warehouse inventory &amp; shift cash audits, plus a Next.js PWA boutique store with Mercado Pago checkout. | [![Releases](https://img.shields.io/badge/Releases-Public-E11D48?style=flat-square&logo=github&logoColor=white)](https://github.com/CoriosMwRaw/eden-rosa-releases) |
 | **OpenCV Studio** | **Open-Source Desktop Tool**<br>`Electron` · `Vanilla JS` · `HTML5 / CSS3` · `OpenXML / PDF Parser` | 100% free, offline, ATS-optimized CV/Resume builder (MIT). Features a heuristic PDF/DOCX extractor, animated 48-point ATS radar audit, 6 executive templates, bilingual UI, and digitally signed Windows installer. | [![Open Source](https://img.shields.io/badge/Code-Open%20Source-22D3EE?style=flat-square&logo=github&logoColor=0A0A0A)](https://github.com/CoriosMwRaw/opencv-studio) |
 | **Kory** | **Offline AI Voice Assistant**<br>`Flutter Desktop` · `Python` · `FastAPI` · `Ollama / llama.cpp` · `faster-whisper` · `Piper TTS` · `SQLite` | Privacy-first technical English tutor embedded in a developer's workflow. Frameless always-on-top overlay with continuous hands-free voice pipeline (VAD + wake-word + local LLM + neural TTS + pronunciation scoring). | ![Private Build](https://img.shields.io/badge/Private-Active%20Build-27272A?style=flat-square) |
-| **AgroSpectra** | **AgriTech GIS &amp; Edge IoT**<br>`Python` · `Sentinel-2` · `Google Earth Engine` · `Streamlit` · `ESP32` · `GeoJSON` | Multispectral satellite monitoring and automated partial-harvest parcel zoning combined with low-cost ESP32 soil &amp; microclimate telemetry nodes engineered for low-connectivity agricultural fields. | ![Private R&D](https://img.shields.io/badge/Private-Active%20R%26D-27272A?style=flat-square) |
+| **Koryx Nadir** | **AgriTech · 3D Hydrology**<br>`Satellite Vigor` · `3D Terrain & Water Flow` · `Field Logbook` | Proprietary agricultural intelligence platform built for producers and agronomists in Mexico: crop vigor monitoring, 3D rainfall and drainage simulation, 4-window historical comparison, and per-hectare financial tracking. | [![Koryx Nadir](https://img.shields.io/badge/Website-Koryx%20Nadir-4ADE80?style=flat-square&labelColor=07120D)](https://koryx-systems.com/koryx-nadir) |
 
 <br>
 
@@ -128,12 +134,16 @@
 
 <br>
 
+  <a href="https://koryx-systems.com/portafolio/ardilla">
+    <img src="https://img.shields.io/badge/Portfolio-koryx--systems.com-E11D48?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio" />
+  </a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/c%C3%A9sar-alberto-l%C3%B3pez-mart%C3%ADnez-446218294/">
     <img src="https://img.shields.io/badge/LinkedIn-Message%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message on LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:ardilla@koryx-systems.com">
-    <img src="https://img.shields.io/badge/Email-ardilla%40koryx--systems.com-E11D48?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Send Email" />
+    <img src="https://img.shields.io/badge/Email-ardilla%40koryx--systems.com-27272A?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Send Email" />
   </a>
 
   <br><br>
